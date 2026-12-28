@@ -1,7 +1,7 @@
 
 # 🎯 ATS Resume Scorer
 
-An AI-powered Applicant Tracking System (ATS) Resume Scorer that analyzes resumes, evaluates their compatibility with job descriptions, and provides actionable feedback to help candidates improve their applications.
+An AI-powered Applicant Tracking System (ATS) Resume Scorer that analyzes resumes, evaluates their compatibility with job descriptions and provides actionable feedback to help candidates improve their applications.
 
 Built with **Python, FastAPI, Streamlit, NLP, Sentence Transformers, Groq, and Supabase**, the application combines rule-based evaluation and semantic analysis to provide a detailed view of resume quality and job-fit.
 
